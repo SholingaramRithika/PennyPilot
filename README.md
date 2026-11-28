@@ -28,19 +28,19 @@ Managing personal finances can become complicated when expenses, budgets, and sa
 
 ---
 
-## 🖥️ Preview
+## 📸 Application Preview
 
-<!-- Add your application screenshots here -->
+### Dashboard
+![PennyPilot Dashboard](screenshots/dashboard.png)
 
-| Dashboard | Analytics |
-|---|---|
-| Add dashboard screenshot | Add analytics screenshot |
+### Analytics
+![PennyPilot Analytics](screenshots/analytics.png)
 
-| Transactions | Budgets |
-|---|---|
-| Add transactions screenshot | Add budgets screenshot |
+### Transactions
+![PennyPilot Transactions](screenshots/transactions.png)
 
----
+### Budgets
+![PennyPilot Budgets](screenshots/budgets.png)
 
 ## 🛠️ Tech Stack
 
